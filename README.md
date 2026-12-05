@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-I'm Zalfy Putra — A Computer Engineering fresh graduate from Universitas Indonesia with proven skills in Software and AI Engineering. Experienced in developing Full Stack applications, building innovative AI solutions, and implementing end-to-end testing workflows to ensure product quality.
+I'm Zalfy Putra — A Full-Stack Software Engineer with proven experience in building full-stack applications and distributed systems across fintech and technology companies. Equipped with professional hands-on experience in feature development, payment integration, internationalization, production deployment, and incident management.
 
 Here are my tech stacks.
 
-[![My Skills](https://skillicons.dev/icons?i=angular,aws,c,css,docker,express,figma,firebase,gcp,go,html,java,js,mongodb,mysql,nestjs,nextjs,nodejs,postgres,postman,prisma,py,pytorch,react,tensorflow,ts&perline=15)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=angular,c,css,docker,express,figma,firebase,gcp,go,html,java,js,mongodb,nextjs,nodejs,postgres,postman,prisma,py,react,supabase,tailwind,ts&perline=15)](https://skillicons.dev)
 
