@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Zalfy Putra — A Full-Stack Software Engineer with proven experience in building full-stack applications and distributed systems across fintech and technology companies. Equipped with professional hands-on experience in feature development, payment integration, internationalization, production deployment, and incident management.
+I'm Zalfy Putra — A Software Engineer with proven expertise in building full-stack applications and distributed systems across fintech and technology companies. Equipped with professional hands-on experience in feature development, payment integration, internationalization, production deployment, and incident management.
 
 Here are my tech stacks.
 
