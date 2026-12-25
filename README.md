@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Zalfy Putra — A software engineer with proven experience in building and maintaining full-stack applications across technology companies. Most recently at Flip, I worked on [Gogogo](https://gogogo.com/), Flip's game voucher top-up platform, to help build their payment, refund, and partner integration systems with Go, Next.js, and PostgreSQL.
+I'm Zalfy Putra — A software engineer with proven experience in building and maintaining full-stack applications across technology companies. Most recently at Flip, I worked on Gogogo, Flip's game voucher top-up platform, to help build their payment, refund, and partner integration systems with Go, Next.js, and PostgreSQL.
 
 Here are my tech stacks.
 
