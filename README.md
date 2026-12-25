@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-I'm Zalfy Putra — A Software Engineer with proven expertise in building full-stack applications and distributed systems across fintech and technology companies. Equipped with professional hands-on experience in feature development, payment integration, internationalization, production deployment, and incident management.
+I'm Zalfy Putra — A software engineer with proven experience in building and maintaining full-stack applications across technology companies. Most recently at Flip, I worked on Gogogo, Flip's game voucher top-up platform, to help build their payment, refund, and partner integration systems with Go, Next.js, and PostgreSQL.
 
 Here are my tech stacks.
 
-[![My Skills](https://skillicons.dev/icons?i=angular,c,css,docker,express,figma,firebase,gcp,go,html,java,js,mongodb,nextjs,nodejs,postgres,postman,prisma,py,react,supabase,tailwind,ts&perline=15)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=angular,c,css,figma,firebase,gcp,go,html,java,js,mongodb,nextjs,postgres,prisma,py,react,supabase,tailwind,ts&perline=12)](https://skillicons.dev)
 
